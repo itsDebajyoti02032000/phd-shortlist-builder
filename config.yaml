@@ -1,0 +1,84 @@
+# PhD Shortlist Builder Configuration
+
+# AWS Bedrock
+aws:
+  region: us-east-1
+  model_id: us.anthropic.claude-opus-4-6-v1
+  max_tokens: 4096
+  temperature: 0.3
+
+# API Configuration
+apis:
+  semantic_scholar:
+    base_url: https://api.semanticscholar.org/graph/v1
+    rate_limit_per_5min: 1
+    timeout: 30
+
+  openalex:
+    base_url: https://api.openalex.org
+    rate_limit_per_second: 10
+    timeout: 30
+
+  arxiv:
+    base_url: http://export.arxiv.org/api/query
+    rate_limit_per_3sec: 1
+    timeout: 30
+
+# Database
+database:
+  path: ./data/shortlist.db
+  cache_ttl_hours: 24
+
+# Embeddings
+embeddings:
+  model: sentence-transformers/all-MiniLM-L6-v2
+  dimension: 384
+  batch_size: 32
+
+# FAISS
+faiss:
+  index_type: IndexFlatL2
+  metric: l2
+
+# Candidate Discovery
+discovery:
+  max_candidates_per_query: 50
+  max_total_candidates: 500
+
+# Validation Thresholds
+validation:
+  min_h_index: 3
+  min_paper_count: 5
+  max_years_since_last_paper: 5
+  common_names:
+    - Wang
+    - Li
+    - Zhang
+    - Chen
+    - Liu
+    - Yang
+    - Huang
+    - Zhao
+    - Wu
+    - Zhou
+    - Smith
+    - Johnson
+    - Brown
+    - Davis
+    - Miller
+    - Wilson
+    - Moore
+    - Taylor
+    - Anderson
+    - Thomas
+
+# Matching & Ranking
+matching:
+  top_k_candidates: 100
+  final_output_count: 50
+  similarity_threshold: 0.6
+
+# Logging
+logging:
+  level: DEBUG
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"

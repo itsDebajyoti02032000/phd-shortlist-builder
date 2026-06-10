@@ -1,0 +1,26 @@
+# Core Dependencies - Minimal Set for MVP
+
+# AWS Bedrock for Claude Opus 4.6
+boto3==1.34.131
+
+# HTTP Clients
+requests==2.31.0           # Synchronous API calls
+aiohttp==3.9.5            # Async API calls for parallel requests
+
+# Vector Search
+faiss-cpu==1.8.0          # CPU-only FAISS (use faiss-gpu if GPU available)
+
+# Embeddings & NLP
+sentence-transformers==2.7.0  # Includes: torch, transformers, numpy
+
+# Data Validation & Parsing
+pydantic==2.7.1           # Schema validation
+
+# Configuration
+python-dotenv==1.0.1      # Load .env files
+PyYAML==6.0.1             # Parse config.yaml
+
+# Utilities (built-in alternatives available)
+# sqlite3 - built-in with Python
+# asyncio - built-in with Python
+# json - built-in with Python

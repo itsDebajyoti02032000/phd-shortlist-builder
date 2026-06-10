@@ -1,0 +1,49 @@
+{
+  "student_id": "student_001",
+  "research_interests": [
+    "Machine Learning for Healthcare",
+    "Medical Image Analysis",
+    "Deep Learning for Diagnosis"
+  ],
+  "target_countries": [
+    "USA",
+    "UK",
+    "Canada"
+  ],
+  "target_intake": {
+    "semester": "Fall",
+    "year": 2027
+  },
+  "education": [
+    {
+      "degree": "Masters in Computer Science",
+      "institution": "University of Example",
+      "major": "Computer Science",
+      "gpa": 3.85,
+      "graduation_year": 2025,
+      "thesis_title": "Deep Learning Approaches for Chest X-Ray Classification"
+    }
+  ],
+  "skills": [
+    "Python",
+    "PyTorch",
+    "TensorFlow",
+    "Computer Vision",
+    "Medical Imaging"
+  ],
+  "publications": [
+    {
+      "title": "Automated Pneumonia Detection from Chest X-Rays using Deep Learning",
+      "venue": "Workshop on Medical Imaging",
+      "year": 2024
+    }
+  ],
+  "projects": [
+    {
+      "title": "COVID-19 Detection System",
+      "description": "Deep learning model for COVID-19 detection from chest CT scans"
+    }
+  ],
+  "intro_call_summary": "Student has strong background in computer science with focus on medical image analysis. Interested in developing novel deep learning methods for clinical decision support.",
+  "needs_funding": true
+}
